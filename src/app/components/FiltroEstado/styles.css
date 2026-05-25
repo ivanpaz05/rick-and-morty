@@ -1,0 +1,18 @@
+.FiltroEstadoContainer {
+    padding: 12px 20px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 1s;
+    
+}
+
+.FiltroEstadoContainer:hover {
+    transform: scale(1.05);
+}
+
+.FiltroEstadoContainer b {
+    color: #FABADA;
+    text-transform: capitalize;
+}

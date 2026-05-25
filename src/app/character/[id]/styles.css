@@ -1,0 +1,70 @@
+.DetalleContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.VolverLink {
+    align-self: flex-start;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: transform 1s;
+}
+
+.VolverLink:hover {
+    transform: scale(1.05);
+}
+
+.DetalleCard {
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    background-color: rgba(0,0,0,0.8);
+    border-radius: 25px;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 30px;
+}
+
+.DetalleCard img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+.DetalleInfo {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 8px;
+}
+
+.DetalleInfo h1 {
+    color: #FABADA;
+}
+
+.DetalleInfo b {
+    color: #FABADA;
+}
+
+.MensajeDetalle {
+    color: black;
+    padding: 30px;
+}
+
+
+@media (max-width: 600px) {
+    .DetalleCard {
+        flex-direction: column;
+        text-align: center;
+    }
+    .DetalleInfo {
+        align-items: center;
+    }
+}

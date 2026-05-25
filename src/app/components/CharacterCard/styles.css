@@ -1,0 +1,48 @@
+.LinkCard {
+    text-decoration: none;
+    width: 100%;
+    color: white;
+}
+
+.ContainerCard {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    background-color: rgba(0,0,0,0.8);
+    border-radius: 25px;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 25px;
+    cursor: pointer;
+    transition: transform 1s;
+}
+
+.ContainerCard:hover {
+    transform: scale(1.02);
+}
+
+.ContainerCard img {
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+}
+
+.InfoContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    color: white;
+}
+
+
+@media (max-width: 600px) {
+    .ContainerCard {
+        flex-direction: column;
+        text-align: center;
+    }
+    .InfoContainer {
+        align-items: center;
+    }
+}

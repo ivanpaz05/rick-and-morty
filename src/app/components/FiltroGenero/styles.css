@@ -1,0 +1,18 @@
+.FiltroGeneroContainer {
+    padding: 12px 20px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 1s;
+    user-select: none;
+}
+
+.FiltroGeneroContainer:hover {
+    transform: scale(1.05);
+}
+
+.FiltroGeneroContainer b {
+    color: #FABADA;
+    text-transform: capitalize;
+}

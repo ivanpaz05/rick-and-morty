@@ -1,0 +1,59 @@
+.PaginadorContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+
+.arrowContainer{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.8);
+    cursor: pointer;
+    transition: transform 1s;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrowContainer p {
+    color: white;
+}
+
+.arrowContainer:hover {
+    transform: scale(1.2);
+}
+
+
+.pageItem {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.7);
+    cursor: pointer;
+    transition: transform 1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pageItem p {
+    color: white;
+}
+
+.pageItem:hover {
+    transform: scale(1.1);
+}
+
+.pageItemActive {
+    background-color: #FABADA;
+}
+
+.pageItemActive p {
+    color: black;
+}
